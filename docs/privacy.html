@@ -9,41 +9,366 @@
 <body>
 <header><a class="brand" href="index.html">VELTRA GPS</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="imprint.html">Imprint</a></nav></header>
 <main>
-<h1>Privacy Policy</h1>
-<p>Last updated: 20 November 2026</p>
-<h2>1. Controller</h2>
-<p>Leon Lammerich, Gotenweg 24, 53859 Niederkassel, Germany, <a href="mailto:veltragps@gmail.com">veltragps@gmail.com</a></p>
-<h2>2. The app works locally</h2>
-<p>No telemetry, no analytics, no advertising, no user account. Input from keyboard, mouse, joystick or controller is processed in memory only and is never stored or sent.</p>
-<h2>3. Data stored on your PC</h2>
-<p>In the folder %APPDATA%\VELTRA-GPS:</p>
+<h1>PRIVACY NOTICE – VELTRA GPS</h1>
+<p>As of: 23 December 2026
+Translation. The German version applies if the two differ.</p>
+<h2>1. Controller for the data processing in the app</h2>
+<p>Leon Lammerich (sole proprietor), Germany<br>
+Email: <a href="mailto:veltragps@gmail.com">veltragps@gmail.com</a><br>
+Legal notice with postal address:<br>
+<a href="https://leonlammerich.com/impressum">https://leonlammerich.com/impressum</a></p>
+<p>The website opens in your browser only when you choose "Legal notice".
+The web server then receives your IP address and technical details of
+your browser. The privacy notice and the contact address stay readable
+offline.</p>
+<h2>2. Principle</h2>
+<p>The app works locally on your PC. There is no telemetry, no analytics or
+advertising service and no user account in the app.
+Input from joystick, controller, keyboard and mouse is processed in
+memory and not transmitted. What you type is not saved. For
+troubleshooting, the log on your PC can note when keys were pressed,
+which keys VELTRA GPS itself held back (movement keys, Windows keys,
+Alt+F4) and the position of the virtual controller's left stick.</p>
+<h2>3. Data stored locally (%APPDATA%\VELTRA-GPS)</h2>
 <ul>
-<li>Profiles and settings (key mapping, deadzones, calibration).</li>
-<li>Log files for troubleshooting. Your Windows user folder is written as %USERPROFILE%. Logs are deleted automatically after 14 days.</li>
-<li>The licence: licence key and activation ID, encrypted with Windows DPAPI (readable only by your Windows user).</li>
-<li>While tweaks are active, the previous Windows values so they can be restored exactly – for "Throttle background apps", for example, process ID, name and priority of the throttled apps and the location of OneDrive. These entries are deleted when the app stops.</li>
-<li>The control center keeps a local memory (brain.json): which settings were changed and when, the hardware values last seen and the result of the last network test.</li>
+<li>Profiles and settings (key mapping, deadzones, calibration)</li>
+<li>Log files for troubleshooting. The Windows user folder is written as %USERPROFILE% in them. Logs are deleted automatically after 14 days, earlier once they exceed 50 MB together.</li>
+<li>The license: license key and activation ID, encrypted with Windows DPAPI (readable only for your Windows user).</li>
+<li>While tweaks are active, the earlier Windows values, so they can be restored exactly – with "Throttle background apps" for example the process ID, name and priority of the throttled apps and the location of OneDrive. These entries are deleted once the earlier value is back.</li>
+<li>Daily backups of your settings (folder "backups"). The seven newest are kept; older ones are deleted automatically.</li>
 </ul>
-<p>None of this leaves your PC. You can delete it at any time in the app under "Profiles and settings → Delete all data".</p>
-<p>The maintenance pause also creates two tasks under "\DP HUB" in the Windows Task Scheduler and notes under HKEY_LOCAL_MACHINE\SOFTWARE\DP HUB which tasks and services it has paused. Both are removed when you switch "Pause maintenance tasks while playing" off. If you switch "Network throttling off" on, the previous Windows value is kept under HKEY_LOCAL_MACHINE\SOFTWARE\DP HUB\Original so it can be restored exactly.</p>
-<h2>4. Hardware display and restart into BIOS</h2>
-<p>The hardware display reads memory (speed, module name), mainboard maker, GPU setting as well as Secure Boot, TPM, boot mode, drive type and BitLocker status locally only. The values last seen and your confirmation of the hardware are stored locally in %APPDATA%\VELTRA-GPS (brain.json, settings.json, logs). This information is not sent anywhere.</p>
-<p>If you click "Restart into BIOS", VELTRA GPS runs the Windows command "shutdown /r /fw /t 30" after your confirmation and a Windows admin prompt. No BIOS settings are changed.</p>
-<h2>5. Purchase and licence check</h2>
-<p>Test versions have no purchase; you receive the licence key directly from us, and Stripe is not used.</p>
-<p>Purchases are processed by Stripe as Merchant of Record (Stripe Managed Payments). Stripe processes order and payment data under its own <a href="https://stripe.com/privacy">privacy policy</a>. Licence keys are issued and checked by Keygen (keygen.sh): on activation and at most once a day, when internet is available, the app sends to Keygen's licence API (api.keygen.sh) the licence key, a pseudonymous device fingerprint and device name (for example "PC-1A2B3C4D"; hashes that contain neither user nor computer name) and the activation ID. The server also sees your IP address and the time. Purpose: checking that the licence is valid (Art. 6(1)(b) GDPR). Both providers are based in the USA; transfers rely on the EU-US Data Privacy Framework or EU standard contractual clauses (Art. 45/46 GDPR).</p>
-<h2>6. Network test</h2>
-<p>Only when you click "Test network": 20 pings each to your router, 1.1.1.1 (Cloudflare) and 8.8.8.8 (Google). No data about you is sent; those services see your IP address and the time, as with any ping.</p>
-<h2>7. Installation through the Microsoft Store</h2>
-<p>If you get the app from the Microsoft Store, Microsoft handles download, installation and updates under its own responsibility; Microsoft's privacy statement applies.</p>
-<h2>8. Update check (only when switched on)</h2>
-<p>The app can fetch a public file with the latest version number at start. No licence or device data is sent; the server only sees your IP address and the time. You can switch this off in the app.</p>
-<h2>9. This website</h2>
-<p>Hosted on GitHub Pages (GitHub Inc., USA). GitHub may log your IP address for security. This site uses no cookies and no tracking.</p>
-<h2>10. Your rights</h2>
-<p>You have the right to access, rectification, erasure, restriction, data portability and objection, and to complain to a data protection authority. Contact us at the address above.</p>
-<div class="lang"><p>Die vollständigen Datenschutzhinweise auf Deutsch stehen in der App unter „Rechtliches“.</p></div>
+<p>Profiles, settings, backups and the memory (brain.json) stay until you
+delete them. You can remove everything at any time in the Hub's settings
+with "Delete all data".
+This data leaves your PC only where it is expressly stated below.</p>
+<p>The error report is created only when you save it. It is a ZIP file on
+your PC. It holds profile, settings, memory, the games found with their
+locations and the logs of the last seven days with an extract on
+performance, plus an overview of your PC: Windows and app
+version, driver status, processor, memory, graphics card, drive,
+monitors, power plan, chosen game and its priority, state of the restore
+point, state and connection of the GMK joystick, the controller's name,
+and names, vendor and product numbers of mouse and keyboard. The license
+key is not included; your Windows user folder is masked. The app does
+not send the report. You can email it to us voluntarily; without it an
+error is often harder to find. We use it only to find and fix the error
+(Art. 6(1)(b) GDPR when it concerns your license or purchased features,
+otherwise our legitimate interest in an app without errors, point (f)).
+The mailbox is with Gmail (Google Ireland Limited, Ireland). Google
+processes the emails under its own privacy policy
+(policies.google.com/privacy). Data can reach Google LLC in the USA,
+which is certified under the EU-US Data Privacy Framework (Art. 45
+GDPR). We delete the report once the error is resolved, at the latest
+six months after the last message.</p>
+<p>The maintenance pause also creates two tasks under "\DP HUB" in the
+Windows Task Scheduler and notes under HKEY_LOCAL_MACHINE\SOFTWARE\DP HUB
+which tasks and services it has paused. Both are removed when you switch
+off "Pause maintenance tasks while playing" or choose "Reset everything".
+If you uninstall the app without resetting first, both tasks and their
+program copy under "C:\Program Files\DP HUB" can remain on the PC.</p>
+<p>The hardware display reads memory (speed, module name), mainboard maker,
+GPU setting, Secure Boot, TPM, boot mode, drive type and BitLocker status
+locally only. VELTRA GPS stores the values last seen and your hardware
+confirmation locally in %APPDATA%\VELTRA-GPS (brain.json, settings.json,
+logs). This information is not transmitted.</p>
+<p>If you click "Restart into BIOS", VELTRA GPS runs the Windows command
+"shutdown /r /fw /t 30" after your confirmation and a Windows admin
+prompt. No BIOS settings are changed.</p>
+<p>The "System" page keeps a local memory (brain.json in the same folder):
+which settings were changed when, the hardware values last seen and the
+result of the last network test.</p>
+<p>The network test runs only when you click "Test network". It sends 20
+pings each to your router and to 1.1.1.1 (Cloudflare) and 8.8.8.8
+(Google). No settings or license data are sent. As with every ping,
+however, Cloudflare, Inc. and Google LLC (both USA) see your IP address
+and the time and process them under their own responsibility. Google LLC
+is certified under the EU-US Data Privacy Framework, and Cloudflare
+states the same for itself (Art. 45 GDPR). More, including how long they
+keep data, is in their privacy policies (cloudflare.com/privacypolicy and
+policies.google.com/privacy). The legal basis is our
+legitimate interest in running the test you started (Art. 6(1)(f) GDPR).</p>
+<p>For changes that apply to the whole PC (network throttling, HAGS, Nagle,
+MPO, game priority and NVIDIA profiles), VELTRA GPS notes the previous
+value under HKEY_LOCAL_MACHINE\SOFTWARE\DP HUB\Original so it can
+restore it.</p>
+<h2>4. Purchase and license check (Keygen)</h2>
+<p>Nothing is paid inside the app, and it processes no payment data. Who
+handles a purchase on the website and which data that involves is stated
+there before you order.
+License keys are managed by Keygen LLC, Austin, Texas, USA (keygen.sh).
+The app sends to its license interface (api.keygen.sh):</p>
+<ul>
+<li>when you activate: the license key, the license's internal number, a pseudonymous device fingerprint and device name (for example "PC-1A2B3C4D") and the value "windows",</li>
+<li>after that, for the check: the license key and the fingerprint, at most once a day when the internet is available, and at every start as long as the license is not stored as valid (for example refused, expired or not checked online for too long),</li>
+<li>with "Deactivate on this PC": the license key and the activation ID or the fingerprint.</li>
+</ul>
+<p>Fingerprint and device name are hash values made from the ID of your
+Windows installation (MachineGuid). They contain neither user name nor
+computer name. The app reads this ID only to check the license you
+activated on this PC (section 25(2) no. 2 of the German TDDDG).
+For technical reasons the server also sees your IP address and the time.
+Purpose: checking whether the license is valid (performance of a
+contract, Art. 6(1)(b) GDPR).
+Keygen processes the data on our behalf. The service providers Keygen
+uses are listed at keygen.sh/privacy. No adequacy decision of the
+European Commission applies to Keygen. The transfer to the USA therefore
+relies on the Commission's standard contractual clauses (Decision (EU)
+2021/914, Art. 46(2)(c) GDPR). They are part of the terms at
+keygen.sh/terms (section 12); you can also ask us for a copy.
+Storage: the key and the device entries stay with Keygen as long as the
+license exists. When you click "Deactivate on this PC", this PC's entry
+is deleted. When the license ends, we delete the rest once we no longer
+need it for claims under the contract, at the latest three years after
+the end of the year in which the license ends (limitation period,
+sections 195 and 199 of the German Civil Code), unless a dispute is
+still open. According to Keygen, its logs and backups are deleted after
+30 days at most and event messages (webhooks) after 90 days at most. The
+law does not require you to provide this data, but the contract for the
+paid features needs it: without this data the license cannot be checked.
+The crosshair and the aim training work without it.</p>
+<h2>5. Installation from the Microsoft Store</h2>
+<p>If you download the app from the Microsoft Store, Microsoft processes
+download, installation and updates under its own responsibility;
+Microsoft's privacy statement applies.</p>
+<h2>6. Update check (on by default)</h2>
+<p>At start the app fetches a public file with the newest version number
+from GitHub (raw.githubusercontent.com). No license or device data is
+sent; the server sees only the IP address and the time. The Store version
+does not do this; the Microsoft Store delivers its updates.
+If you have an NVIDIA graphics card, the app asks NVIDIA at start for the
+newest driver, in the Store version too. It loads a product list
+(www.nvidia.com) and then asks for the driver (gfwsl.geforce.com).
+NVIDIA's ID numbers for your card model and fixed search values that are
+the same for everyone are transmitted, plus, as always, IP address and
+time.
+The legal basis is our legitimate interest in keeping the app up to date
+and secure and in pointing out outdated graphics drivers (Art. 6(1)(f)
+GDPR). We ourselves receive and store nothing. GitHub, Inc. and NVIDIA
+Corporation (both USA) process the requests under their own
+responsibility and are certified under the EU-US Data Privacy Framework
+(Art. 45 GDPR; list: dataprivacyframework.gov/list). Notes on storage are
+in their privacy statements.
+Both are voluntary. You switch them off in the settings with "Check for
+updates at start"; the app works without them.</p>
+<h2>7. Aim training</h2>
+<p>The app's training runs on your PC; your results stay there. If you open
+the online trainer (app.3daimtrainer.com), you load another provider's
+website in a window of the app; pages of steelseries.com can appear there
+for signing in. These providers' privacy policies apply; they see at
+least your IP address and the time. The window stores cookies and
+website data on your PC (folders "aim-webview" and "aim-online-webview" in
+%APPDATA%\VELTRA-GPS and "aim-standalone-webview" in
+%LOCALAPPDATA%\VELTRA-GPS). "Delete all data" removes them too.</p>
+<h2>8. Your rights</h2>
+<p>You have the right of access, rectification, erasure, restriction of
+processing and data portability (Art. 15 to 18 and 20 GDPR).
+Your right to object is in section 9.
+Please email the controller named in section 1.
+You can also complain to a data protection authority. The one responsible
+for us is the Landesbeauftragte für Datenschutz und Informationsfreiheit
+Nordrhein-Westfalen (www.ldi.nrw.de).
+There is no automated decision-making within the meaning of Art. 22 GDPR
+and no profiling. If your license key is refused by mistake, write to us
+and we will check it by hand.</p>
+<h2>9. YOUR RIGHT TO OBJECT (Art. 21 GDPR)</h2>
+<p>Where we process data on the basis of a legitimate interest (Art. 6(1)(f)
+GDPR), you can object at any time on grounds relating to your particular
+situation. We then no longer process this data, unless we have compelling
+legitimate grounds that override your interests, rights and freedoms, or
+need it to establish, exercise or defend legal claims. An email to the
+controller named in section 1 is enough. We do not use your data for
+advertising.</p>
+<div class="lang" lang="de">
+<h1>DATENSCHUTZHINWEISE – VELTRA GPS</h1>
+<p>Stand: 23.12.2026</p>
+<h2>1. Verantwortlicher für die Datenverarbeitung in der App</h2>
+<p>Leon Lammerich (Einzelunternehmer), Deutschland<br>
+E-Mail: <a href="mailto:veltragps@gmail.com">veltragps@gmail.com</a><br>
+Impressum mit Postanschrift / Legal notice and postal address:<br>
+<a href="https://leonlammerich.com/impressum">https://leonlammerich.com/impressum</a></p>
+<p>Erst wenn du „Impressum“ auswählst, öffnet sich die Website im Browser.
+Der Webserver erhält dabei deine IP-Adresse und technische Angaben
+deines Browsers. Die Datenschutzhinweise und die Kontaktadresse
+bleiben auch offline lesbar.</p>
+<h2>2. Grundsatz</h2>
+<p>Die App arbeitet lokal auf deinem PC. Es gibt keine Telemetrie, keine
+Analyse- oder Werbedienste und kein Benutzerkonto in der App.
+Eingaben von Joystick, Controller, Tastatur und Maus werden im
+Arbeitsspeicher verarbeitet und nicht übertragen. Was du tippst, wird
+nicht gespeichert. Zur Fehlersuche kann das Protokoll auf deinem PC
+festhalten, wann Tasten gedrückt wurden, welche Tasten VELTRA GPS selbst
+abgefangen hat (Bewegungstasten, Windows-Tasten, Alt+F4) und wie der
+linke Stick des virtuellen Controllers stand.</p>
+<h2>3. Lokal gespeicherte Daten (%APPDATA%\VELTRA-GPS)</h2>
+<ul>
+<li>Profile und Einstellungen (Tastenbelegung, Deadzones, Kalibrierung)</li>
+<li>Protokolldateien zur Fehlersuche. Der Windows-Benutzerordner wird darin als %USERPROFILE% geschrieben. Protokolle werden nach 14 Tagen automatisch gelöscht, früher, wenn sie zusammen 50 MB überschreiten.</li>
+<li>Die Lizenz: Lizenzschlüssel und Aktivierungs-ID, verschlüsselt mit Windows DPAPI (nur für deinen Windows-Benutzer lesbar).</li>
+<li>Solange Tweaks aktiv sind, die vorherigen Windows-Werte, damit sie danach exakt wiederhergestellt werden – bei "Hintergrund-Apps drosseln" z. B. Prozess-ID, Name und Priorität der gedrosselten Apps sowie der Speicherort von OneDrive. Diese Einträge werden gelöscht, sobald der vorherige Wert zurück ist.</li>
+<li>Tägliche Sicherungen deiner Einstellungen (Ordner "backups"). Es bleiben die sieben neuesten; ältere werden automatisch gelöscht.</li>
+</ul>
+<p>Profile, Einstellungen, Sicherungen und das Gedächtnis (brain.json)
+bleiben, bis du sie löschst. Du kannst alles jederzeit im Hub in den
+Einstellungen mit "Alle Daten löschen" entfernen.
+Diese Daten verlassen deinen PC nur, soweit es unten ausdrücklich steht.</p>
+<p>Der Fehlerbericht entsteht nur, wenn du ihn speicherst. Er ist eine
+ZIP-Datei auf deinem PC. Darin stehen Profil, Einstellungen, Gedächtnis,
+die gefundenen Spiele mit ihren Speicherorten sowie Protokolle der
+letzten sieben Tage mit einem Auszug zur Leistung, dazu eine Übersicht
+deines PCs: Windows- und App-Version, Treiberstatus, Prozessor,
+Arbeitsspeicher, Grafikkarte, Laufwerk, Monitore, Energieplan, gewähltes
+Spiel und seine Priorität, Stand des Wiederherstellungspunkts, Zustand
+und Anschluss des GMK-Joysticks, der Name des Controllers sowie Namen,
+Hersteller- und Produktnummern von Maus und Tastatur. Der
+Lizenzschlüssel ist nicht enthalten; dein Windows-Benutzerordner wird
+verdeckt. Die App sendet den Bericht nicht. Du kannst ihn uns freiwillig
+per E-Mail schicken; ohne ihn lässt sich ein Fehler oft schwerer finden.
+Wir nutzen ihn nur, um den Fehler zu finden und zu beheben (Art. 6 Abs.
+1 lit. b DSGVO, wenn es um deine Lizenz oder gekaufte Funktionen geht,
+sonst unser berechtigtes Interesse an einer fehlerfreien App, lit. f).
+Das Postfach liegt bei Gmail (Google Ireland Limited, Irland). Google
+verarbeitet die E-Mails nach seiner eigenen Datenschutzerklärung
+(policies.google.com/privacy). Dabei können Daten in die USA an Google
+LLC gelangen; das Unternehmen ist nach dem EU-US Data Privacy Framework
+zertifiziert (Art. 45 DSGVO). Wir löschen den Bericht, sobald der Fehler
+geklärt ist, spätestens sechs Monate nach der letzten Nachricht.</p>
+<p>Die Wartungspause legt zusätzlich zwei Aufgaben unter "\DP HUB" in der
+Windows-Aufgabenplanung an und merkt sich unter
+HKEY_LOCAL_MACHINE\SOFTWARE\DP HUB, welche Aufgaben und Dienste sie
+gerade pausiert hat. Beides wird entfernt, wenn du den Schalter
+"Wartungsaufgaben beim Spielen pausieren" ausschaltest oder "Alles
+zurücksetzen" wählst. Deinstallierst du die App, ohne vorher
+zurückzusetzen, können beide Aufgaben und ihre Programmkopie unter
+"C:\Program Files\DP HUB" auf dem PC bleiben.</p>
+<p>Die Hardware-Anzeige liest Arbeitsspeicher (Takt, Modulbezeichnung),
+Mainboard-Hersteller, GPU-Einstellung sowie Secure Boot, TPM,
+Startmodus, Datenträgertyp und BitLocker-Status nur lokal aus. Zuletzt
+gesehene Werte und deine Bestätigung der Hardware speichert VELTRA GPS
+lokal im Ordner %APPDATA%\VELTRA-GPS (brain.json, settings.json,
+Protokolle). Diese Angaben werden nicht übertragen.</p>
+<p>Klickst du "Neustart ins BIOS", startet VELTRA GPS nach deiner
+Bestätigung und einer Windows-Admin-Abfrage den Windows-Befehl
+"shutdown /r /fw /t 30". Es werden keine BIOS-Einstellungen geändert.</p>
+<p>Die Seite "System" führt ein lokales Gedächtnis (brain.json im selben
+Ordner): welche Einstellungen wann geändert wurden, zuletzt gesehene
+Hardware-Werte und das Ergebnis des letzten Netzwerktests.</p>
+<p>Der Netzwerktest läuft nur, wenn du "Netzwerk testen" klickst. Er sendet
+je 20 Pings an deinen Router sowie an 1.1.1.1 (Cloudflare) und 8.8.8.8
+(Google). Einstellungen oder Lizenzdaten werden dabei nicht gesendet.
+Cloudflare, Inc. und Google LLC (beide USA) sehen aber wie bei jedem
+Ping deine IP-Adresse und den Zeitpunkt und verarbeiten sie in eigener
+Verantwortung. Google LLC ist nach dem EU-US Data Privacy Framework
+zertifiziert, Cloudflare nach eigenen Angaben ebenfalls (Art. 45 DSGVO).
+Mehr dazu, auch zur Speicherdauer, steht in ihren
+Datenschutzerklärungen (cloudflare.com/privacypolicy und
+policies.google.com/privacy). Rechtsgrundlage ist unser berechtigtes
+Interesse, den von dir gestarteten Test auszuführen (Art. 6 Abs. 1 lit.
+f DSGVO).</p>
+<p>Bei Änderungen, die für den ganzen PC gelten (Netzwerk-Drosselung, HAGS,
+Nagle, MPO, Spiel-Priorität und NVIDIA-Profile), merkt sich VELTRA GPS
+den vorherigen Wert unter HKEY_LOCAL_MACHINE\SOFTWARE\DP HUB\Original,
+um ihn beim Zurücksetzen wiederherzustellen.</p>
+<h2>4. Kauf und Lizenzprüfung (Keygen)</h2>
+<p>In der App selbst wird nichts bezahlt, und sie verarbeitet keine
+Zahlungsdaten. Wer einen Kauf auf der Website abwickelt und welche Daten
+dabei anfallen, steht dort vor der Bestellung.
+Die Lizenzschlüssel verwaltet die Keygen LLC, Austin, Texas, USA
+(keygen.sh). Die App sendet an deren Lizenzschnittstelle
+(api.keygen.sh):</p>
+<ul>
+<li>beim Aktivieren: den Lizenzschlüssel, die interne Nummer der Lizenz, einen pseudonymen Geräte-Fingerabdruck und Gerätenamen (z. B. "PC-1A2B3C4D") sowie die Angabe "windows",</li>
+<li>danach zur Prüfung: den Lizenzschlüssel und den Fingerabdruck, höchstens einmal täglich, wenn Internet verfügbar ist, und bei jedem Start, solange die Lizenz nicht als gültig gespeichert ist (z. B. abgelehnt, abgelaufen oder zu lange nicht online geprüft),</li>
+<li>bei "Auf diesem PC deaktivieren": den Lizenzschlüssel und die Aktivierungs-ID oder den Fingerabdruck.</li>
+</ul>
+<p>Fingerabdruck und Gerätename sind Hashwerte aus der Kennung deiner
+Windows-Installation (MachineGuid). Sie enthalten weder Benutzernamen
+noch Computernamen. Die App liest diese Kennung nur, um die von dir
+aktivierte Lizenz auf diesem PC zu prüfen (§ 25 Abs. 2 Nr. 2 TDDDG).
+Technisch bedingt sieht der Server außerdem deine IP-Adresse und den
+Zeitpunkt. Zweck: Prüfung, ob die Lizenz gültig ist (Vertragserfüllung,
+Art. 6 Abs. 1 lit. b DSGVO).
+Keygen verarbeitet die Daten in unserem Auftrag. Welche Dienstleister
+Keygen dafür einsetzt, steht unter keygen.sh/privacy. Für Keygen gilt
+kein Angemessenheitsbeschluss der EU-Kommission. Die Übermittlung in die
+USA stützt sich deshalb auf die Standardvertragsklauseln der
+EU-Kommission (Beschluss (EU) 2021/914, Art. 46 Abs. 2 lit. c DSGVO).
+Sie sind Teil der Bedingungen unter keygen.sh/terms (Abschnitt 12); eine
+Kopie bekommst du auch von uns auf Anfrage.
+Speicherdauer: Schlüssel und Geräteeinträge bleiben bei Keygen, solange
+die Lizenz besteht. Klickst du "Auf diesem PC deaktivieren", wird der
+Eintrag dieses PCs gelöscht. Endet die Lizenz, löschen wir den Rest,
+sobald wir ihn nicht mehr für Ansprüche aus dem Vertrag brauchen,
+spätestens drei Jahre nach dem Ende des Jahres, in dem die Lizenz endet
+(Verjährung, §§ 195, 199 BGB), außer ein Streit läuft noch. Protokolle
+und Sicherungen löscht Keygen nach eigenen Angaben nach höchstens
+30 Tagen, Ereignismeldungen (Webhooks) nach höchstens 90 Tagen.
+Gesetzlich musst du diese Daten nicht angeben, für den Vertrag über die
+kostenpflichtigen Funktionen sind sie aber nötig: Ohne diese Daten lässt
+sich die Lizenz nicht prüfen. Fadenkreuz und Aim-Training funktionieren
+auch ohne sie.</p>
+<h2>5. Installation über den Microsoft Store</h2>
+<p>Lädst du die App über den Microsoft Store, verarbeitet Microsoft
+Download, Installation und Updates in eigener Verantwortung; es gilt
+die Datenschutzerklärung von Microsoft.</p>
+<h2>6. Update-Prüfung (ab Werk eingeschaltet)</h2>
+<p>Beim Start ruft die App eine öffentliche Datei mit der neuesten
+Versionsnummer bei GitHub ab (raw.githubusercontent.com). Dabei werden
+keine Lizenz- oder Gerätedaten gesendet; der Server sieht nur
+IP-Adresse und Zeitpunkt. In der Store-Version entfällt diese Abfrage;
+Updates liefert der Microsoft Store.
+Hast du eine NVIDIA-Grafikkarte, fragt die App beim Start bei NVIDIA nach
+dem neuesten Treiber, auch in der Store-Version. Sie lädt dazu eine
+Produktliste (www.nvidia.com) und fragt dann nach dem Treiber
+(gfwsl.geforce.com). Übertragen werden NVIDIAs Kennnummern für dein
+Kartenmodell und feste Suchwerte, die bei allen gleich sind, dazu wie
+immer IP-Adresse und Zeitpunkt.
+Rechtsgrundlage ist unser berechtigtes Interesse, die App aktuell und
+sicher zu halten und dich auf veraltete Grafiktreiber hinzuweisen
+(Art. 6 Abs. 1 lit. f DSGVO). Wir selbst erhalten und speichern dabei
+nichts. GitHub, Inc. und NVIDIA Corporation (beide USA) verarbeiten die
+Zugriffe in eigener Verantwortung und sind nach dem EU-US Data Privacy
+Framework zertifiziert (Art. 45 DSGVO; Liste:
+dataprivacyframework.gov/list). Hinweise zur Speicherung stehen in ihren
+Datenschutzerklärungen.
+Beides ist freiwillig. Du schaltest es in den Einstellungen mit "Beim
+Start nach Updates suchen" ab; die App läuft auch ohne.</p>
+<h2>7. Aim-Training</h2>
+<p>Das Training der App läuft auf deinem PC; deine Ergebnisse bleiben dort.
+Öffnest du den Online-Trainer (app.3daimtrainer.com), lädst du die
+Website eines anderen Anbieters in einem Fenster der App; zum Anmelden
+können dort auch Seiten von steelseries.com erscheinen. Dafür gelten die
+Datenschutzerklärungen dieser Anbieter; sie sehen mindestens IP-Adresse
+und Zeitpunkt. Cookies und Websitedaten speichert das Fenster auf
+deinem PC (Ordner "aim-webview" und "aim-online-webview" in
+%APPDATA%\VELTRA-GPS und "aim-standalone-webview" in
+%LOCALAPPDATA%\VELTRA-GPS). "Alle Daten löschen" entfernt auch sie.</p>
+<h2>8. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung
+der Verarbeitung und Datenübertragbarkeit (Art. 15 bis 18 und 20 DSGVO).
+Dein Widerspruchsrecht steht in Abschnitt 9.
+Wende dich dazu per E-Mail an den in Abschnitt 1 genannten
+Verantwortlichen.
+Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde
+beschweren. Für uns zuständig ist die Landesbeauftragte für Datenschutz
+und Informationsfreiheit Nordrhein-Westfalen (www.ldi.nrw.de).
+Eine automatisierte Entscheidung im Sinn von Art. 22 DSGVO oder
+Profilbildung findet nicht statt. Wird dein Lizenzschlüssel zu Unrecht
+abgelehnt, schreib uns; dann prüfen wir das von Hand.</p>
+<h2>9. DEIN WIDERSPRUCHSRECHT (Art. 21 DSGVO)</h2>
+<p>Soweit wir Daten auf Grundlage eines berechtigten Interesses (Art. 6
+Abs. 1 lit. f DSGVO) verarbeiten, kannst du dem aus Gründen, die sich
+aus deiner besonderen Situation ergeben, jederzeit widersprechen. Wir
+verarbeiten diese Daten dann nicht mehr, außer wir haben zwingende
+schutzwürdige Gründe, die deine Interessen, Rechte und Freiheiten
+überwiegen, oder wir brauchen sie, um Rechtsansprüche geltend zu machen,
+auszuüben oder zu verteidigen. Eine E-Mail an den in Abschnitt 1
+genannten Verantwortlichen genügt. Für Werbung verwenden wir deine Daten
+nicht.</p>
+</div>
+<h2>GitHub Pages</h2>
+<p>These pages are hosted on GitHub Pages (GitHub, Inc., USA). GitHub sees your IP address and technical details of your browser and may log them for security (Art. 6(1)(f) GDPR). GitHub states that it is certified under the EU-US Data Privacy Framework. There are no cookies and no tracking here.</p>
+<p>Diese Seiten liegen bei GitHub Pages (GitHub, Inc., USA). GitHub sieht deine IP-Adresse und technische Angaben deines Browsers und kann sie zur Sicherheit protokollieren (Art. 6 Abs. 1 lit. f DSGVO). GitHub ist nach eigenen Angaben nach dem EU-US Data Privacy Framework zertifiziert. Hier gibt es keine Cookies und kein Tracking.</p>
 </main>
-<footer><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="imprint.html">Imprint / Impressum</a><p>Payments are handled by Stripe (Managed Payments), our Merchant of Record.</p></footer>
+<footer><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="imprint.html">Imprint</a></footer>
 </body>
 </html>
